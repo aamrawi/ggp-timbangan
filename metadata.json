@@ -1,0 +1,6 @@
+{
+  "name": "GGP Timbangan",
+  "description": "Aplikasi Laporan Pengecekan Antara Timbangan Laboratorium & Ekspor Word (.docx) - PT. Great Giant Pineapple (Pineapple Protection & Laboratory R&D)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

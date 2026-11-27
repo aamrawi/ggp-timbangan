@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">GGP Timbangan</string>
+    <string name="company_name">PT. Great Giant Pineapple</string>
+    <string name="department_name">Pineapple Protection &amp; Laboratory R&amp;D</string>
+    <string name="report_title">LAPORAN PENGECEKAN ANTARA TIMBANGAN LABORATORIUM</string>
+    <string name="nav_form">Input Cek</string>
+    <string name="nav_preview">Pratinjau</string>
+    <string name="nav_guide">Panduan</string>
+    <string name="btn_download_docx">Unduh Laporan Word (.docx)</string>
+    <string name="btn_share_docx">Bagikan</string>
+    <string name="status_pass">MEMENUHI</string>
+    <string name="status_fail">TIDAK MEMENUHI</string>
+    <string name="status_incomplete">BELUM LENGKAP</string>
+    <string name="cd_company_logo">Logo PT. Great Giant Pineapple</string>
+</resources>
